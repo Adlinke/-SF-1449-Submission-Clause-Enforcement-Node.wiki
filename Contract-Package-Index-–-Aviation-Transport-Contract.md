@@ -58,8 +58,8 @@ PART IV – REPRESENTATIONS AND INSTRUCTIONS
 
 📌 Deployment Notes
 
-• Section A (SF‑1449) = your cover form
-• Section I (Clauses) = your tactical enforcement (52.247‑30 + 52.247‑44)
+• Section A (SF‑1449) = my cover form
+• Section I (Clauses) = my tactical enforcement (52.247‑30 + 52.247‑44)
 • Sections B–M = supporting structure for pricing, performance, and evaluation
 
 
